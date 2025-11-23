@@ -1,0 +1,51 @@
+html><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RSN Online Exam — Computer Basics (10 MCQs)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo">RSN</div>
+      <div>
+        <h1>RSN Online Exam — Computer Basics</h1>
+        <p class="lead">10 Multiple Choice Questions — Login to unlock the full exam</p>
+      </div>
+    </div>
+
+    <div class="login-card" id="loginCard">
+      <h2>Student Login</h2>
+      <div class="field">
+        <label>Username</label>
+        <input id="username" placeholder="Enter name">
+      </div>
+      <div class="field">
+        <label>Password</label>
+        <input id="password" type="password" placeholder="Enter password">
+      </div>
+      <button class="btn" id="loginBtn">Login</button>
+      <div class="hint">Demo password: <strong>exam123</strong></div>
+    </div>
+<div id="exam">
+      <div class="meta">
+        <div>Welcome, <span id="studentName"></span></div>
+        <div><strong>Total Questions:</strong> 10</div>
+      </div>
+
+      <div class="card-grid" id="questionsGrid">
+        <!-- Question cards injected here -->
+      </div>
+
+      <div class="actions">
+        <button class="btn" id="submitBtn">Submit &amp; Grade</button>
+        <div class="result" id="result"></div>
+      </div>
+    </div>
+
+    <footer>Made with ❤ by RSN — 3D-style cards &amp; simple scoring</footer>
+  </div>
+
+  <script src="script.js"></script>
+
+</body></html>
